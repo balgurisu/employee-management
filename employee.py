@@ -7,7 +7,7 @@ print("Employee ID:", employee_id)
 print("Employee Name:", name)
 print("Department:", department)
 print("Salary:", salary)
-bonus = 5000
+bonus = 10000
 total_salary = salary + bonus
 
 print("Bonus:", bonus)
