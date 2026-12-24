@@ -12,3 +12,5 @@ total_salary = salary + bonus
 
 print("Bonus:", bonus)
 print("Total Salary:", total_salary)
+location = "New Jersey"
+print("Location:", location)
